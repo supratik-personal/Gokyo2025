@@ -1,0 +1,8 @@
+# Personal notes and helper files that should not go online
+SuggestedEdits.txt
+*.zip
+
+# Files Windows and macOS create by themselves
+Thumbs.db
+desktop.ini
+.DS_Store
